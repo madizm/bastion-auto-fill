@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bastion Auto Fill 配置</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Bastion Auto Fill 配置</h1>
+        <p class="page-desc">配置堡垒机账号，以及每个堡垒机内部关联的服务器账号。</p>
+      </div>
+      <label class="switch"><input id="enabled" type="checkbox" />启用</label>
+    </header>
+
+    <section class="notice">
+      凭据保存在 Chrome 本地存储中。请只在可信设备上使用，并优先配合操作系统磁盘加密/浏览器主密码策略。
+    </section>
+
+    <label class="row checkbox-row"><input id="autoSubmit" type="checkbox" /> 填写后自动点击登录按钮</label>
+
+    <section>
+      <div class="section-head">
+        <h2>堡垒机与关联服务器</h2>
+        <button id="addBastion" type="button">新增堡垒机</button>
+      </div>
+      <div id="bastions" class="list"></div>
+    </section>
+
+    <footer>
+      <button id="exportConfig" type="button">导出 JSON</button>
+      <label class="import-btn">导入 JSON<input id="importConfig" type="file" accept="application/json" hidden /></label>
+      <button id="save" class="primary" type="button">保存</button>
+    </footer>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
