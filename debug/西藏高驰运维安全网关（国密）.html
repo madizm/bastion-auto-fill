@@ -1,0 +1,2065 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)https://172.17.15.20/client/index/maintenance -->
+<html lang="zh_CN" style="height: auto; min-height: 100%; overflow: visible;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="renderer" content="webkit">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+
+        
+        <link rel="shortcut icon" href="https://172.17.15.20/favicon.ico?1718684429">
+        <title>西藏高驰运维安全网关（国密）</title>
+        
+            <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/global.custom.css">            <style type="text/css">
+                .table-fixed{
+                    table-layout: fixed;
+                }
+                .table-fixed-td td{
+                    overflow: hidden;
+                    white-space: nowrap;
+                    text-overflow: ellipsis;
+                }
+            </style>
+        
+<link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/bs3.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/jquery-ui.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/common.css">
+<link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/lte2.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/skins.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/font-awesome.min.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/ionicons.css"><link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/iconfont.css">
+
+        
+        
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery.min.js.下载"></script>
+
+        
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery.pjax.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/lang.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/zh_CN.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/polling.js.下载"></script>
+
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/polyfill.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/global.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/global.custom.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/global.js(1).下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/global.verify.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/global.common.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/globalExt.js.下载"></script>        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery.placeholder.min.js.下载"></script>
+        <!--[if lt IE 9]>
+        <script type="text/javascript" src="/static/common/ie8.js?6558bff1" ></script>        <![endif]-->
+        
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/static/common/bs3/html5shiv.min.js?6558bff1" ></script><![endif]-->
+<!--[if lt IE 9]>
+<script type="text/javascript" src="/static/common/bs3/respond.min.js?6558bff1" ></script><![endif]-->
+<script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/bs3.js.下载"></script><script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/bs3-loading.js.下载"></script><script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery-ui.min.js.下载"></script>
+<script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/lte2.js.下载"></script><script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/active.js.下载"></script>
+        
+        
+                    <meta name="CONFIG_PRODUCT" content="STD">
+                <meta name="CONFIG_AUDIT_SENDER_MSG" content="n">
+                <meta name="CONFIG_CONSOLE_LOGIN_IPMAC_LIMIT" content="n">
+                <meta name="CONFIG_PROCESS_EXCEPT_NOTIFY" content="n">
+                <meta name="CONFIG_GM_SUPPORT_HIDDEN" content="n">
+                <meta name="CONFIG_EXPORT_SUFFIX_SUPPORT_ET" content="n">
+                <meta name="CONFIG_THREE_PRIVAGE_SUPPORT" content="n">
+                <meta name="CONFIG_TRANS_NOENCRYPT_SUPPORT" content="y">
+                <meta name="CONFIG_SECCQUERY_SUPPORT" content="n">
+                <meta name="CONFIG_PWD_POLICY_SUPPORT" content="n">
+                <meta name="CONFIG_IPRULE_SUPPORT" content="n">
+                <meta name="CONFIG_AUDIT_MONITOR_HIDDEN" content="n">
+                <meta name="CONFIG_AUDIT_RECORD_EXPORT_HIDDEN" content="n">
+                <meta name="CONFIG_AUDIT_REPLAY_RECORD_HIDDEN" content="n">
+                <meta name="CONFIG_AUDIT_MONITOR_SOFTWARE_DOWNLOAD_HIDDEN" content="n">
+                <meta name="CONFIG_LOGIN_LIMIT_LOCK_MUST_SUPPORT" content="n">
+                <meta name="CONFIG_TRANS_CHANGEPWD_ENCRYPT_SUPPORT" content="n">
+                <meta name="CONFIG_ENFORCE_CHANGE_PASSWD_SUPPORT" content="n">
+                <meta name="CONFIG_EXPORT_USER_TRIM_PASS_SUPPORT" content="n">
+                <meta name="CONFIG_EXPORT_RESOURCE_TRIM_PASS_SUPPORT" content="n">
+                <meta name="CONFIG_ALERT_ADD_DEFAULT_SUPPORT" content="n">
+                <meta name="CONFIG_FILTER_ADMIN_SUPPORT" content="n">
+                <meta name="CONFIG_FILTER_ADMIN_LIC_SUPPORT" content="n">
+                <meta name="CONFIG_FORBIDDEN_EXPORT_PASS_SUPPORT" content="n">
+                <meta name="CONFIG_TICKET_FORBIDDEN_NEXT_APPROVER_SUPPORT" content="n">
+                <meta name="CONFIG_TIP_SHOW_SUPPORT" content="y">
+                <meta name="CONFIG_USER_JUMP_CONSOLE_HIDDEN" content="n">
+                <meta name="CONFIG_USER_JUMP_OPRATE_HIDDEN" content="n">
+                <meta name="CONFIG_FORBIDDEN_SMS_AUTH_SUPPORT" content="n">
+                <meta name="CONFIG_FORBIDDEN_SMS_APPLY_SUPPORT" content="n">
+                <meta name="CONFIG_AVATAR_SUPPORT" content="n">
+                <meta name="CONFIG_HA_CHANGE_LOG_HIDDEN" content="n">
+                <meta name="CONFIG_SYSTEM_ROLE_HIDDEN" content="n">
+                <meta name="CONFIG_INTERFACE_SMS_HIDDEN" content="n">
+                <meta name="CONFIG_INTERFACE_SSO_HIDDEN" content="n">
+                <meta name="CONFIG_INTERFACE_EXTERN_API_HIDDEN" content="n">
+                <meta name="CONFIG_REPORT_HIDDEN" content="n">
+                <meta name="CONFIG_EXPORT_PASS_SUPPORT" content="n">
+                <meta name="CONFIG_HTTP_CHANG_PASS_SUPPORT" content="n">
+                <meta name="CONFIG_DISABLE_MODIFY_SUPER_NAME" content="n">
+                <meta name="CONFIG_ALLOW_READ_APPROVER_DATA" content="n">
+                <meta name="CONFIG_CNF_ADAPT_UOS" content="n">
+                <meta name="CONFIG_DATA_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_CNF_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_DATA_ADAPT_UOS" content="n">
+                <meta name="CONFIG_APPROVER_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_AUDIT_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_LOGIN_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_MANAGE_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_SYSTEM_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_APPROVER_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_AUDIT_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_LOGIN_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_MANAGE_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_HISTORY_SYSTEM_LOG_ADAPT_UOS" content="n">
+                <meta name="CONFIG_FIRST_CHANGE_PASS_ENCRYPT" content="n">
+                <meta name="CONFIG_ADMIN_CHANGE_SELF_PASS_ENCRYPT" content="n">
+                <meta name="CONFIG_GPK_USB_LOGIN_PASS_FORBIDDEN_AUTO" content="n">
+                <meta name="CONFIG_GPK_ACCOUNT_SSH_CERT_PASS_FORBIDDEN_AUTO" content="n">
+                <meta name="CONFIG_GPK_FTP_PASS_FORBIDDEN_AUTO" content="n">
+                <meta name="CONFIG_SUPPORT_AUTH_SOURCE_CKEY" content="n">
+                <meta name="CONFIG_SUPPORT_INNER_LICENSE_API" content="n">
+                <meta name="CONFIG_SUPPORT_SIGNAL_LOGIN_TIYIYUN" content="n">
+            
+    </head>
+    <body class="hold-transtion skin-blue sidebar-mini" style="overflow: auto; height: auto; min-height: 100%;">
+        
+        
+<div class="wrapper" style="height: auto; min-height: 100%;">
+    
+    <style>
+        .skin-blue .wrapper,
+        .skin-blue .main-sidebar,
+        .skin-blue .left-side {
+            background-color: #f4f4f4;
+        }
+
+
+    </style>
+        <header class="main-header">
+<a href="https://172.17.15.20/client/index/maintenance#" class="logo">
+    <span class="logo-mini">OSM</span>
+    <span class="logo-lg">西藏高驰运维安全网关（国密）</span>
+</a><nav class="navbar navbar-static-top">
+<a href="https://172.17.15.20/client/index/maintenance#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+    <span class="sr-only">切换</span>
+    <span class="icon-bar"></span>
+</a><div class="navbar-header ">
+    <ul class="nav navbar-nav">
+<li class="active">
+    <a href="https://172.17.15.20/client/index/maintenance">
+    设备运维
+</a>
+    
+</li><li>
+    <a href="https://172.17.15.20/client/ticket/index">
+    工单
+</a>
+    
+</li>    <li>
+    <a href="https://172.17.15.20/client/resource/index">
+    设备信息
+</a>
+    
+</li></ul>
+</div><div class="navbar-custom-menu ">
+    <ul class="nav navbar-nav">
+    <!-- 首页 -->
+
+
+        
+    <!-- 下载页面 -->
+    <li class="dropdown messages-menu" title="相关下载">
+        <a href="https://172.17.15.20/software" target="_blank">
+            <i class="fa fa-download " style="font-size:1.1em" aria-hidden="true"></i>        </a>
+    </li>
+
+    <!-- 消息 -->
+    <li class="dropdown notifications-menu" title="系统消息">
+        <a href="https://172.17.15.20/client/index/maintenance#" class="dropdown-toggle" data-toggle="dropdown">
+            <i class="fa fa-bell-o " aria-hidden="true"></i>            <span class="label label-danger" id="message_count">0</span>
+            <input type="text" id="run_time" style="display: none">
+        </a>
+        <ul class="dropdown-menu">
+            <!-- 消息下拉菜单的具体内容 -->
+            <!--   一级菜单栏  最右侧用户的下拉信息列表  -->
+<!--  不设置用户头 -->
+<li class="header" id="msgcenter_header" style="display: none"></li>
+<li>
+    <ul class="menu" id="msgcenter_content">
+        <!--li><a href="#">工单审批（20）</a></li>
+        <li><a href="#">运维审批（10）</a></li>
+        <li><a href="#">文件审批（5）</a></li>
+        <li><a href="#">系统消息（5）</a></li-->
+    </ul>
+</li>
+<li class="footer">
+    <a href="https://172.17.15.20/client/msgcenter/msgCenter" class="btn btn-default btn-flat">全部消息</a>
+</li>        </ul>
+    </li>
+    <script type="text/javascript">
+        window.polling.register({
+            id : "message",
+            cycle: 30,
+            validate: function(){
+                return $(".notifications-menu").length > 0;
+            },
+            params: function() {
+                var run_time = $(".notifications-menu").find('#run_time').val();
+                if (run_time.length < 1) {
+                    run_time = '1970-01-01 00:00:00';
+                }
+                return {run_time: run_time};
+            },
+            func : function(input) {
+//                alert(JSON.stringify(input.rows[0]));
+                //input为后端对此任务的返回值
+                $(".notifications-menu").find('#run_time').val(input.run_time);
+                $(".notifications-menu").find('#message_count').html(input.count);
+                if (input.count == 0) {
+                    document.getElementById('msgcenter_header').style.display = "none";
+                } else {
+                    //显示"你有N条未读消息"
+                    var header = _('MSG_USER_MSG_BOX_HEADER_1') + input.count + _('MSG_USER_MSG_BOX_HEADER_2');
+                    document.getElementById('msgcenter_header').style.display = "";
+                    document.getElementById('msgcenter_header').innerHTML = header;
+                    //显示前10条未读消息标题
+                    var html = [];
+                    for (var j = 0; j < input.rows.length; j++) {
+                        html.push('<li><a href="/client/msgcenter/msgCenter?id=' + input.rows[j]['id'] + '" title="'+input.rows[j]['title']+'">' + input.rows[j]['title'] + '</a></li>');
+                    }
+                    document.getElementById('msgcenter_content').innerHTML = html.join('');
+                }
+            }
+        });
+
+        window.polling.register({
+            id : "loginstatus",
+            cycle: 5,
+            validate: function(){
+                return true;
+            },
+            params: function() {
+                return {"loginstatus":Date()};
+            },
+            func : function(input) {
+                if(parseInt(input.data) !== 0){
+                    global.custom.alert(input.msg, function(){
+                        window.top.location.href = "/client/login/index";
+                    }, "failed");
+                    window.polling.clearRegister();
+                }
+            },
+            errorfunc:function(input){
+                // 不需要立即处理,有可能确实在进行页面的跳转.
+                setTimeout(function(){
+                    alert("请检查网络或是重启浏览器后重新登录!")
+                    window.polling.clearRegister();
+                    window.top.location.href = "/client/login/index";}, 30000)
+            },
+        });
+    </script>
+
+    <!-- 颜色切换（暂时先不做） -->
+     <!-- 退出登录 -->
+    <li class="dropdown notifications-menu" style="width: 90px; text-align: center;">
+        <a href="https://172.17.15.20/client/index/maintenance#" class="dropdown-toggle" data-toggle="dropdown" style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                                                                                                <span class="hidden-xs" id="current_user_name" title="yjt-zrzhfxjcyjxt07">yjt-zrzhfxjcyjxt07</span>
+                                    </a>
+        <ul class="dropdown-menu" style="right: auto">
+            <!--   用户的具体信息  -->
+            <!--   一级菜单栏  最右侧用户的下拉信息列表  -->
+<!--  不设置用户头 -->
+<!--  li class="user-header"></li -->
+
+<li>
+    <ul class="menu">
+                                <li><a href="https://172.17.15.20/client/index/index" id="toggle_client_system" style="display: none">转向运维</a></li>
+                <li><a href="https://172.17.15.20/console/user/userSetup" id="toggle_console_setup" style="display: none;">帐号设置</a></li>
+        <li><a href="https://172.17.15.20/client/user/userSetup" id="toggle_client_setup" style="">帐号设置</a></li>
+        <li> <a href="https://172.17.15.20/client/login/logout">退出登录</a></li>
+    </ul>
+</li>
+
+    
+                <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/userDropDown.js.下载"></script>        </ul>
+    </li>
+
+</ul>
+</div></nav></header>    <section class="content  ">
+    
+    <input type="hidden" id="hidden_current_user_id" name="hidden_current_user_id" value="10066">
+    <div class="row">
+        <div class="col-md-2">
+    <div class="box " id="device_group_tree_box" style="margin-bottom:0">
+
+        
+
+        <div class="box-header 
+    with-border
+" style="font-weight:bold">
+        运维组
+    </div>
+
+        <div class="box-body ">
+        
+<style type="text/css">
+    .ztree.bh-maintenance-org-tree .fa {
+        font: normal normal normal 14px/1 FontAwesome;
+    }
+
+    .ztree.bh-maintenance-org-tree .glyphicon {
+        font-family: 'Glyphicons Halflings';
+    }
+
+
+    #device_group_tree_wrapper {
+        overflow: auto;
+        position: relative;
+    }
+    .ztree.bh-maintenance-org-tree {
+        padding:0;
+        margin:0
+    }
+
+
+    bh-maintenance-org-tree li span.button.fa{
+        background-image: none;
+        line-height: normal;
+        /*font: normal normal normal 14px/1 FontAwesome;*/
+        margin: 0;
+        margin-bottom:3px;
+        height:100%
+    }
+
+</style>
+    <div id="device_group_tree_wrapper" style="height: 166px;">
+        <ul id="treeDemo" class="ztree  bh-maintenance-org-tree"><li id="treeDemo_1" class="level0" tabindex="0" hidefocus="true" treenode=""><span id="treeDemo_1_switch" title="" class="button level0 switch roots_close" treenode_switch=""></span><a id="treeDemo_1_a" class="level0 curSelectedNode" treenode_a="" onclick="" target="_blank" style="" title="默认可访问(19)"><span id="treeDemo_1_ico" title="" treenode_ico="" class="button ico_close" style=""></span><span id="treeDemo_1_span" class="node_name">默认可访问(19)</span></a></li><li id="treeDemo_4" class="level0" tabindex="0" hidefocus="true" treenode=""><span id="treeDemo_4_switch" title="" class="button level0 switch center_close" treenode_switch=""></span><a id="treeDemo_4_a" class="level0" treenode_a="" onclick="" target="_blank" style="" title="我的收藏夹"><span id="treeDemo_4_ico" title="" treenode_ico="" class="button ico_close" style=""></span><span id="treeDemo_4_span" class="node_name">我的收藏夹</span></a></li><li id="treeDemo_5" class="level0" tabindex="0" hidefocus="true" treenode=""><span id="treeDemo_5_switch" title="" class="button level0 switch center_close" treenode_switch=""></span><a id="treeDemo_5_a" class="level0" treenode_a="" onclick="" target="_blank" style="" title="批量登录组"><span id="treeDemo_5_ico" title="" treenode_ico="" class="button ico_close" style=""></span><span id="treeDemo_5_span" class="node_name">批量登录组</span></a></li><li id="treeDemo_6" class="level0" tabindex="0" hidefocus="true" treenode=""><span id="treeDemo_6_switch" title="" class="button level0 switch bottom_close" treenode_switch=""></span><a id="treeDemo_6_a" class="level0" treenode_a="" onclick="" target="_blank" style="" title="命令自动执行"><span id="treeDemo_6_ico" title="" treenode_ico="" class="button ico_close" style=""></span><span id="treeDemo_6_span" class="node_name">命令自动执行</span></a></li></ul>
+    </div>
+
+
+    <script type="text/javascript">
+        $(function(){
+            function resizeTreeHeight() {
+                $("#device_group_tree_wrapper").height($(window).outerHeight() - 145);
+            }
+            $(window).resize(function(){
+                resizeTreeHeight();
+            });
+
+            resizeTreeHeight();
+
+            $(window).scroll(function(){
+                var top = $(window).scrollTop();
+                var box = $("#device_group_tree_box");
+                if (top > 50) {
+                    var p = box.parent().width();
+                    box.css('position', 'fixed')
+                        .css('top', '10px')
+                        .css('width', p + 'px')
+                    ;
+
+                    $("#device_group_tree_wrapper").height($(window).outerHeight() - 85);
+                } else {
+                    box.css('position', 'relative')
+                        .css('top', 0)
+                    ;
+                    $("#device_group_tree_wrapper").height($(window).outerHeight() - 145);
+                }
+            });
+        });
+    </script>
+
+    </div>
+
+        
+
+</div>
+
+</div>        <div class="col-md-10 normal" style="padding-left: 10px;">
+                        <div class="box row col-md-5 " data-widget="box-widget" style="width: 65%;padding-left: 0px;padding-right: 0px;">
+
+        
+
+        <div class="box-header ">
+        
+        <div class="row">
+        <div class="col-md-9">
+            <button type="button" class="btn btn-default default-btn" onclick="m.btn.evtAddLogin()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">添加到收藏夹</span>
+
+</button>            <button type="button" class="btn btn-default multi-btn default-btn" onclick="m.ppt.evtMultiLogin()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">批量登录</span>
+
+</button>            <button type="button" class="btn btn-default cmd-auto-btn" onclick="m.ppt.evtCmdOps()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">命令自动执行</span>
+
+</button>            <button type="button" class="btn btn-default custom-btn hide" onclick="m.btn.evtCustomRemove()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">移除</span>
+
+</button>            <button type="button" class="btn btn-default default-btn" onclick="m.btn.evtToolManage()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">工具管理器</span>
+
+</button>            <button type="button" class="btn btn-default snapshot-btn hide" onclick="m.btn.evtSelectAll()" style="display: none;">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">全选</span>
+
+</button>            <button type="button" class="btn btn-default default snapshot-btn hide" onclick="m.btn.evtNotSelect()" style="display: none;">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">全不选</span>
+
+</button>            <button type="button" class="btn btn-default default snapshot-btn hide" onclick="m.btn.evtRemove()" style="display: none;">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">移除</span>
+
+</button>            <button type="button" class="btn btn-default default snapshot-btn hide" onclick="m.btn.evtAllLogin()" style="display: none;">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">全部批量登录</span>
+
+</button>            <button type="button" class="btn btn-default default snapshot-btn hide" onclick="m.btn.evtSelectLogin()" style="display: none;">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">选中批量登录</span>
+
+</button>        </div>
+        <div class=" col-md-3">
+            <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search default_search" id="default_table_search">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入设备/ip/服务" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+            <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search snapshot_search hide" id="snapshot_table_search">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入设备/ip/服务/快照/角色/帐号/工具" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+        </div>
+    </div>
+
+    </div>
+
+        <div class="box-body ">
+        
+    <style>
+        table  tbody  tr td{
+            /*background-color: #FFFFFF;*/
+            padding-left:4px;
+            padding-right:4px;
+            height:32px;
+            word-break:break-all;
+            text-overflow:ellipsis;
+            white-space:nowrap;
+            overflow:hidden;
+            word-wrap:normal;
+        }
+
+
+        .current{
+            /*height: 40px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+
+        .current_snapshot{
+            /*height: 37px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+
+        .service_btn
+        {
+            position: relative;
+        }
+
+        .service_btn::before{
+            transition: width 0.2s ease-in;
+            position: absolute;
+            top:0px;
+            left: 0px;
+            width: 0px;
+            content: '';
+            height: 100%;
+            background: #3c8dbc;
+        }
+        .service_btn:hover::before{
+            width: 100%;
+            opacity: 0.5;
+            background:#3c8dbc;
+        }
+
+
+    </style>
+    <div class="row  default-table">
+        <div class="col-md-12">
+            <table class="table table-striped table-bordered table-hover table-condensed" id="a" style="table-layout:fixed;"><thead><tr><th class="text-center th_checkbox"><input type="checkbox" data-selector-val="#a"></th><th style="width: 18%;">设备名称</th><th style="width: 25%;">ip/域</th><th style="width: 45%;">选择服务</th><th style="width: 12%;">登录快照</th></tr></thead><tbody><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="232"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-中间件服务器0001"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-中间件服务器0001">自然灾害综合风险监测预警系统-中间件服务器0001</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(232)"><option value="172.21.135.44">172.21.135.44</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="232" mark="339" onclick="m.service.show(232,339)">SSH</button><button type="button" title="9001" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="232" mark="379" onclick="m.service.show(232,379)">9001</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="232" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="233"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-中间件服务器0002"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-中间件服务器0002">自然灾害综合风险监测预警系统-中间件服务器0002</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(233)"><option value="172.21.135.45">172.21.135.45</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="233" mark="340" onclick="m.service.show(233,340)">SSH</button><button type="button" title="9001" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="233" mark="380" onclick="m.service.show(233,380)">9001</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="233" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="234"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-中间件服务器0003"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-中间件服务器0003">自然灾害综合风险监测预警系统-中间件服务器0003</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(234)"><option value="172.21.135.46">172.21.135.46</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="234" mark="341" onclick="m.service.show(234,341)">SSH</button><button type="button" title="9001" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="234" mark="381" onclick="m.service.show(234,381)">9001</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="234" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="235"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-数据库服务器0001"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-数据库服务器0001">自然灾害综合风险监测预警系统-数据库服务器0001</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(235)"><option value="172.21.135.47">172.21.135.47</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="KStudio" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="235" mark="465" onclick="m.service.show(235,465)">KStudi.</button><button type="button" title="apipost" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="235" mark="429" onclick="m.service.show(235,429)">apipos.</button><button type="button" title="navicat" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="235" mark="384" onclick="m.service.show(235,384)">navica.</button></div><span class="glyphicon glyphicon-triangle-bottom  more_service"></span></div><div style="display: none;"><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="235" mark="342" onclick="m.service.show(235,342)">SSH</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="235" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="236"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-数据库服务器0002"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-数据库服务器0002">自然灾害综合风险监测预警系统-数据库服务器0002</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(236)"><option value="172.21.135.48">172.21.135.48</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="236" mark="343" onclick="m.service.show(236,343)">SSH</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="236" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="237"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-数据库服务器0003"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-数据库服务器0003">自然灾害综合风险监测预警系统-数据库服务器0003</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(237)"><option value="172.21.135.49">172.21.135.49</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="237" mark="344" onclick="m.service.show(237,344)">SSH</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="237" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="238"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-web应用服务器01"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-web应用服务器01">自然灾害综合风险监测预警系统-web应用服务器01</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(238)"><option value="172.21.135.50">172.21.135.50</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="postman" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="238" mark="483" onclick="m.service.show(238,483)">postma.</button><button type="button" title="8083" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="238" mark="479" onclick="m.service.show(238,479)">8083</button><button type="button" title="apipost" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="238" mark="428" onclick="m.service.show(238,428)">apipos.</button></div><span class="glyphicon glyphicon-triangle-bottom  more_service"></span></div><div style="display: none;"><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="8081" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="238" mark="382" onclick="m.service.show(238,382)">8081</button><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="238" mark="345" onclick="m.service.show(238,345)">SSH</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="238" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center current"><input type="checkbox" data-selector-val="#a" value="239"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-业务应用服务器01" class="current"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-业务应用服务器01">自然灾害综合风险监测预警系统-业务应用服务器01</a></span></td><td mark="device_ip" class="current"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(239)"><option value="172.21.135.51">172.21.135.51</option></select></td><td mark="device_service" class="current"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-sm btn-primary" device_id="239" mark="346" onclick="m.service.show(239,346)">SSH</button><button type="button" title="apipost" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="239" mark="482" onclick="m.service.show(239,482)">apipos.</button></div></div></td><td mark="device_snapshot" class="current"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="239" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="240"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-地图服务器01"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-地图服务器01">自然灾害综合风险监测预警系统-地图服务器01</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(240)"><option value="172.21.135.52">172.21.135.52</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="240" mark="347" onclick="m.service.show(240,347)">SSH</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="240" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr><tr><td class="text-center"><input type="checkbox" data-selector-val="#a" value="241"></td><td mark="device_name" title="自然灾害综合风险监测预警系统-机器学习引擎服务器01"><span style="height: 22px;"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#000;" onclick="return false;" class="js_edit" title="自然灾害综合风险监测预警系统-机器学习引擎服务器01">自然灾害综合风险监测预警系统-机器学习引擎服务器01</a></span></td><td mark="device_ip"><select class="ip_domain" name="device_ip" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;" onchange="m.service.ip_domain(241)"><option value="172.21.135.53">172.21.135.53</option></select></td><td mark="device_service"><div><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="443" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="395" onclick="m.service.show(241,395)">443</button><button type="button" title="5560" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="393" onclick="m.service.show(241,393)">5560</button><button type="button" title="SSH" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="348" onclick="m.service.show(241,348)">SSH</button></div><span class="glyphicon glyphicon-triangle-bottom  more_service"></span></div><div style="display: none;"><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="18082" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="400" onclick="m.service.show(241,400)">18082</button><button type="button" title="18080" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="399" onclick="m.service.show(241,399)">18080</button><button type="button" title="18081" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="398" onclick="m.service.show(241,398)">18081</button></div></div><div style="display: none;"><div class="btn-group btn-group-justified  service_btn_group row col-md-11" role="group" style="display:inline;margin-top:1px;margin-bottom:2px;"><button type="button" title="1935" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="397" onclick="m.service.show(241,397)">1935</button><button type="button" title="80" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="396" onclick="m.service.show(241,396)">80</button><button type="button" title="554" style="width: 73px;height: 27px;" class="btn btn-default btn-sm" device_id="241" mark="394" onclick="m.service.show(241,394)">554</button></div></div></td><td mark="device_snapshot"><a href="https://172.17.15.20/client/index/maintenance#" style="color:#337ab7;" mark="1" device_id="241" onclick="return m.snapshot.show(this);"><span class="glyphicon glyphicon-time" style="font-size:25px;"></span></a></td></tr></tbody></table>
+        </div>
+    </div>
+
+    <div class="row  snapshot-table hide">
+        <div class="col-md-12">
+            <table class="table table-striped table-bordered table-hover table-condensed" id="c" style="table-layout:fixed;"><thead><tr><th class="text-center th_checkbox"><input type="checkbox" data-selector-val="#c"></th><th style="width: 15%;">设备名称</th><th style="width: 13%;">ip/域</th><th style="width: 32%;">登录快照名</th><th style="width: 10%;">角色</th><th style="width: 10%;">服务</th><th style="width: 10%;">帐号</th><th style="width: 10%;">工具</th></tr></thead><tbody><tr><td class="text-center text-green" colspan="8">暂无数据</td></tr></tbody></table>
+        </div>
+    </div>
+
+    <div class="row default-page">
+        <div class="col-md-12">
+            <div class="pull-right" id="pagination_1" style=""><div class="whj_jqueryPaginationCss-1"><div class="whj_padding whj_color">默认显示</div><select class="whj_border whj_bgc whj_hover" name="whj_pageSize"><option value="10" selected="">10</option><option value="20">20</option><option value="50">50</option><option value="100">100</option></select><div class="whj_padding whj_color">行</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_firstPage">首页</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_previousPage">&lt;&lt;</div><div class="whj_border whj_padding whj_bgc whj_checked" name="whj_page" data-page="1">1</div><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_page" data-page="2">2</div><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_nextPage">&gt;&gt;</div><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_lastPage">尾页</div><div class="whj_padding whj_color">跳至</div><input type="text" style="width: 35px;" class="whj_border whj_color" name="whj_toPage"><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_confirm">确定</div><div class="whj_padding whj_color">共2页</div></div></div>
+        </div>
+    </div>
+
+    <div class="row snapshot-page hide">
+        <div class="col-md-12">
+            <div class="pull-right" id="pagination_3" style=""><div class="whj_jqueryPaginationCss-1"><div class="whj_padding whj_color">默认显示</div><select class="whj_border whj_bgc whj_hover" name="whj_pageSize"><option value="10">10</option><option value="20" selected="">20</option><option value="50">50</option><option value="100">100</option></select><div class="whj_padding whj_color">行</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_firstPage">首页</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_previousPage">&lt;&lt;</div><div class="whj_border whj_padding whj_bgc whj_checked" name="whj_page" data-page="1">1</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_nextPage">&gt;&gt;</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_lastPage">尾页</div><div class="whj_padding whj_color">跳至</div><input type="text" style="width: 35px;" class="whj_border whj_color" name="whj_toPage"><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_confirm">确定</div><div class="whj_padding whj_color">共1页</div></div></div>
+        </div>
+    </div>
+
+    </div>
+
+        
+
+</div>
+
+            <div class="box row col-md-5  snapshot" data-widget="box-widget" style="width: 35%;margin-left: 25px;display: none;padding-right: 0px;padding-left: 0px;">
+
+        
+
+        <div class="box-header hide">
+        
+    </div>
+
+        <div class="box-body ">
+        
+    <div id="snapshot" style="padding-bottom: 5px; height:150px; overflow-y: auto; ">
+        <table class="table table-striped table-bordered table-hover " style="table-layout:fixed;">
+            <thead>
+                <tr>
+                    <th style="width: 139px;">登录快照名称</th>
+                    <th style="width: 207px;">操作</th>
+                </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </div>
+
+    </div>
+
+        
+
+</div>
+
+            <div class="box row col-md-5 tips" data-widget="box-widget" style="width: 35%; margin-left: 25px; padding-right: 0px; padding-left: 0px; display: none;">
+
+        
+
+        <div class="box-header hide">
+        
+    </div>
+
+        <div class="box-body ">
+        
+    <div id="tips" style="padding-bottom: 5px; height:150px; overflow-y: auto; ">
+        请选择设备对应的服务，配置登录参数（角色、帐号、工具等）后，可进行“立即登录”或“添加到登录快照”。
+    </div>
+
+    </div>
+
+        
+
+</div>
+
+            <div class="box row col-md-5 tipsSnapshot" data-widget="box-widget" style="width: 35%;margin-left: 25px;padding-right: 0px;padding-left: 0px; display:none;">
+
+        
+
+        <div class="box-header hide">
+        
+    </div>
+
+        <div class="box-body ">
+        
+    <div id="tipsSnapshot" style="padding-bottom: 5px; height:150px; overflow-y: auto; ">
+        请选择设备对应的服务，配置登录参数（角色、帐号、工具等）后，点击“添加到登录快照”
+    </div>
+
+    </div>
+
+        
+
+</div>
+
+            <div class="box row col-md-5 login" data-widget="box-widget" style="width: 35%; margin-left: 25px; padding-right: 0px; padding-left: 0px;">
+
+        
+
+        <div class="box-header hide">
+        
+    </div>
+
+        <div class="box-body ">
+        
+    <style>
+        .align_right{
+            text-align: right;
+        }
+
+
+        .restool_icon{
+            width: 40px;
+            height: 40px;
+        }
+
+
+        .text-green {
+            color: #00a65a !important;
+        }
+
+
+        #toolList a{ border:1px dashed #ccc; margin-left:10px; margin-bottom:10px; border-radius:3px; height:40px; width:40px; background-color:#d3e7fb;}
+        #toolList a.notool{ background-color:#dedede;}
+        #toolList a.distool{ background-color:#dedede;}
+        #toolList a img{ margin:4px;}
+
+
+        #toolList  li{
+            position: relative;
+            /*margin: 10px;*/
+            width: 50px;
+            height: 50px;
+            float: left;
+        }
+
+        /* img selection */
+
+        #toolList li.selected:before {
+            content: "\2714";
+            display: block;
+            position: absolute;
+            margin: auto;
+            top: -30px; left: 0; bottom: 0; right: 0;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            color: #00c09e;
+            font-weight:900;
+            text-align: center;
+            font-size: 30px;
+            z-index: 10;
+            opacity: 1;
+            transition:         0.3s linear;
+            -o-transition:      0.3s linear;
+            -ms-transition:     0.3s linear;
+            -moz-transition:    0.3s linear;
+            -webkit-transition: 0.3s linear;
+            -o-user-select:      none;
+            -moz-user-select:    none;
+            -webkit-user-select: none;
+            cursor: pointer;
+            -khtml-opacity:1;
+            -moz-opacity:1;
+            filter:alpha(opacity=100);
+            filter: progid:DXImageTransform.Microsoft.Alpha(opacity=100)
+        }
+
+        #toolList li.selected img {
+            /* box-shadow: 0 0 0 4px #00c09e;*/
+            animation:        selected 0.3s cubic-bezier(0.250, 0.100, 0.250, 1.000);
+            -o-animation:     selected 0.3s cubic-bezier(0.250, 0.100, 0.250, 1.000);
+            -ms-animation:    selected 0.3s cubic-bezier(0.250, 0.100, 0.250, 1.000);
+            -moz-animation:   selected 0.3s cubic-bezier(0.250, 0.100, 0.250, 1.000);
+            -webkit-animation: selected 0.3s cubic-bezier(0.250, 0.100, 0.250, 1.000);
+        }
+
+        #toolList li img:hover {
+            transform: scale(1.1);
+            -webkit-transform: scale(1.1);
+            -moz-transform: scale(1.1);
+            -o-transform: scale(1.1);
+            -ms-transform: scale(1.1);
+            overflow: hidden;
+        }
+
+
+            .on{
+                background-color:#d6e8ff;
+            }
+
+            #login > table  > td{
+                border-top: 1px solid #d6e8ff;;
+            }
+
+</style>
+    <div id="login" class="table-responsive on" style=" font-size: 14px; ">
+        <input type="text" class="hide" name="id">
+        <div class="" role="menu">
+
+            <table class="table text-nowrap" style="table-layout:fixed;">
+
+
+                                <tbody><tr mark="snapshot_name" style="display: none;">
+                    <td style="width: 78px;" title="快照名称"><b>快照名称</b></td>
+                    <td style="">
+                        <input class="form-control" type="text" name="name" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 100%;">
+                    </td>
+                    <td style="width: 85px;"></td>
+                </tr>
+
+
+                                <tr>
+                    <td style="width: 78px;" title="服务名称"><b>服务名称</b></td>
+                    <td style="" mark="device_service">SSH</td>
+                    <td style="width: 85px;"><button class="btn btn-success btn-sm" mark="service_detch">连通测试</button></td>
+                </tr>
+
+                                <tr>
+                    <td title="选择角色"><b>选择角色</b></td>
+                    <td mark="device_role"><select class="form-control" name="device_role" id="" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 100%;"><option value="2778" selected="">应急厅-自然灾害综合风险监测预警系统</option></select></td>
+                    <td><button class="btn btn-link" onclick="return m.ppt.information();">详情</button> </td>
+                </tr>
+
+                                <tr>
+                    <td title="登录帐号"><b>登录帐号</b></td>
+                    <td mark="device_account"><select class="form-control" name="device_account" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 100%;"><option value="-99">自定义从帐号</option></select></td>
+                    <td>
+                        <button class="btn btn-link" style="" onclick="return m.ppt.removeUserAccount();">删除</button>
+                    </td>
+                </tr>
+
+                <tr class="">
+                    <td> </td>
+                    <td>
+                        <div class="privilage" style="display: none;">
+                            <input type="checkbox" name="su_switch" class="from-control" value="">是否自动切换到特权帐号
+                        </div>
+                        <div class="sua" style="display: none;">
+
+                        </div>
+
+                        <div class="custom" style="margin-top: 10px;">
+
+                                <div class=" " style="display: none;">
+                                    <div class="checkbox">
+                                        <label>
+                                            <input type="checkbox" name="save_custom_flag" value="">保存自定义帐号
+                                        </label>
+                                    </div>
+
+                            </div>
+
+
+                            <div class="col-sm-10" style="padding-left: 0px;">
+                                <label for="inputEmail3" class="col-sm-2 control-label">帐号</label>
+                                <input type="text" class="form-control" style="margin-left: 20px;" name="custom_account">
+                            </div>
+
+
+
+                            <div class="col-sm-10" style="margin-top: 5px;padding-left: 0px;">
+                                <label for="inputPassword3" class="col-sm-2 control-label">密码</label>
+                                <input type="password" autocomplete="off" style="margin-left: 20px;" class="form-control" name="custom_password">
+                            </div>
+
+                        </div>
+                    </td>
+                    <td></td>
+
+                </tr>
+
+                
+
+
+                
+                <tr>
+                    <td title="登录方式"><b>登录方式</b></td>
+                    <td mark="device_method"><select class="form-control" name="device_method" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 100%;"><option value="3">本地登录</option><option value="4">应用登录</option><option value="5">HTML5</option></select></td>
+                    <td></td>
+                </tr>
+
+                
+                <tr>
+                    <td title="选择工具"><b>选择工具</b></td>
+                    <td mark="device_tool" colspan="2"><div id="toolList" style="display: block;"><li mark="1" name="Putty" type="1" class="" href="javascript:void(0)" title="Putty" style="display:inline-block; width: 50px;height: 70px;"><img src="./西藏高驰运维安全网关（国密）_files/putty.png" class="restool_icon"><span style="font-size: 14px;position: absolute;top: 40px;left: 0px;width:40px;display:block;overflow: hidden;">Putty</span></li><li mark="2" name="SecureCRT" type="1" class="" href="javascript:void(0)" title="SecureCRT" style="display:inline-block; width: 50px;height: 70px;"><img src="./西藏高驰运维安全网关（国密）_files/SecureCRT.png" class="restool_icon"><span style="font-size: 14px;position: absolute;top: 40px;left: 0px;width:40px;display:block;overflow: hidden;">SecureCRT</span></li><li mark="36" name="Xshell" type="1" class="selected" href="javascript:void(0)" title="Xshell" style="display:inline-block; width: 50px;height: 70px;"><img src="./西藏高驰运维安全网关（国密）_files/xshell.png" class="restool_icon"><span style="font-size: 14px;position: absolute;top: 40px;left: 0px;width:40px;display:block;overflow: hidden;">Xshell</span></li><li mark="38" name="SSHClient" type="1" class="" href="javascript:void(0)" title="SSHClient" style="display:inline-block; width: 50px;height: 70px;"><img src="./西藏高驰运维安全网关（国密）_files/sshclient.png" class="restool_icon"><span style="font-size: 14px;position: absolute;top: 40px;left: 0px;width:40px;display:block;overflow: hidden;">SSHClient</span></li></div></td>
+
+                </tr>
+
+
+                <tr class="hide" mark="rdp_size" style="display: none;">
+                    <td title="屏幕大小"><b>屏幕大小</b></td>
+                    <td>
+                        <select name="screen_size" class="form-control" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;">
+                            <option value="auto">自适应</option>
+                            <option value="full">全屏</option>
+                            <option value="800x600">800x600</option>
+                            <option value="1024x768">1024x768</option>
+                            <option value="1280x720">1280x720</option>
+                            <option value="1280x768">1280x768</option>
+                            <option value="1440x900">1440x900</option>
+                        </select>
+                    </td>
+                    <td></td>
+                </tr>
+
+                <tr class="hide" mark="rdp_clip" style="display: none;">
+                    <td></td>
+                    <td>
+                        <div>
+                            <input type="checkbox" name="cliprdr" class="from-control" value="">开启RDP剪切板
+                        </div>
+                    </td>
+                    <td></td>
+                </tr>
+
+
+                <tr class="hide" mark="rdp_clip_info" style="display: none;">
+                    <td title="剪切板"><b>剪切板</b></td>
+                    <td>
+                        <div mark="rdp_clip_info_uplink"></div>
+                        <div mark="rdp_clip_info_downlink"></div>
+                    </td>
+                    <td></td>
+                </tr>
+
+
+
+                <tr class="hide" mark="rdp_keybord" style="display: none;">
+                    <td></td>
+                    <td>
+                        <div>
+                            <input type="checkbox" name="keyboardaudit" class="from-control" value="">开启键盘审计
+                        </div>
+                    </td>
+                    <td></td>
+                </tr>
+
+                                <tr class="hide" mark="rdp_disk_map" style="display: none;">
+                    <td></td>
+                    <td>
+                        <div>
+                            <input type="checkbox" name="direct" class="from-control" value="">开启磁盘映射
+                        </div>
+                    </td>
+                    <td></td>
+                </tr>
+
+
+
+                <tr class="hide" mark="rdp_disk" style="display: none;">
+                    <td title="磁盘映射"><b>磁盘映射</b></td>
+                    <td>
+                        <div>
+                            <input type="checkbox" name="disk[]" data-v="C:" class="from-control" value="">C:
+                            <input type="checkbox" name="disk[]" data-v="D:" class="from-control" value="">D:
+                            <input type="checkbox" name="disk[]" data-v="E:" class="from-control" value="">E:
+                            <input type="checkbox" name="disk[]" data-v="F:" class="from-control" value="">F:
+                            <input type="checkbox" name="disk[]" data-v="G:" class="from-control" value="">G:
+                            <input type="checkbox" name="disk[]" data-v="H:" class="from-control" value="">H:
+                        </div>
+                    </td>
+                    <td></td>
+                </tr>
+
+
+
+                <tr class="hide" mark="rdp_disk_info" style="display: none;">
+                    <td title="磁盘映射"><b>磁盘映射</b></td>
+                    <td>
+                        <div mark="rdp_disk_info_stat">磁盘映射(管理员已禁用)</div>
+                    </td>
+                    <td></td>
+                </tr>
+
+                <tr class="hide" mark="rdp_disk_info_h5" style="display: none;">
+                    <td title="磁盘映射"><b>磁盘映射</b></td>
+                    <td>
+                        <div mark="rdp_disk_info_stat_h5">磁盘映射(暂不支持)</div>
+                    </td>
+                    <td></td>
+                </tr>
+
+                <tr class="hide" mark="rdp_acc" style="display: none;">
+                    <td title="访问方式"><b>访问方式</b></td>
+                    <td>
+                        <select name="loginas" class="" style="padding: 4px;border: 1px solid #9ac2e5;text-align: center;width: 130px;">
+                            <option value="NORMAL">NORMAL</option>
+                            <option value="CONSOLE">CONSOLE</option>
+                        </select>
+                    </td>
+                    <td></td>
+                </tr>
+                <tr class="" mark="button_group">
+                                        <td colspan="3">
+                        <button type="button" mark="login" class="btn btn-primary btn-sm">立即登录</button>
+
+                                            <button type="button" data="default_save" mark="snapshot" class="btn btn-info btn-sm">添加到登录快照</button>
+                                            <button type="button" style="display: none;" data="default_update" mark="update" class="btn btn-info btn-sm">保存</button>
+
+                        <button type="button" data="default_cache" mark="cache" class="btn btn-info btn-sm">添加到批量登录</button>
+                    </td>
+                </tr>
+
+            </tbody></table>
+        </div>
+    </div>
+
+    
+
+    
+
+    </div>
+
+        
+
+</div>
+
+            
+
+<style>
+    .time_div {
+        height: 40px;
+        line-height: 40px;
+        border: 1px solid #444;
+        margin-top: 10px;
+        margin-left: 100px;
+        border-radius: 10px;
+        padding-left: 10px;
+        width: 180px;
+    }
+</style>
+
+            
+                    </div>
+        <div class="col-md-4 cmdops_main" style="padding-left: 10px; display: none;">
+            <div class="box row col-md-12 " data-widget="box-widget" style="padding-left: 0px;padding-right: 0px;">
+
+        
+
+        <div class="box-header ">
+        
+        <div class="row">
+        <div class="col-md-8">
+            <button type="button" class="btn btn-default cmdops-btn" onclick="m.cmdmain.evtExportMoreFile()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">批量导出文件</span>
+
+</button>            <button type="button" class="btn btn-default cmdops-btn" onclick="m.cmdmain.evtDeleteMoreFile()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">批量删除文件</span>
+
+</button>        </div>
+        <div class=" col-md-4">
+            <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search cmdops_search" id="cmdops_table_search">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入ip地址或域名" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+        </div>
+    </div>
+
+    </div>
+
+        <div class="box-body ">
+        
+    <style>
+        table  tbody  tr td{
+            /*background-color: #FFFFFF;*/
+            padding-left:4px;
+            padding-right:4px;
+            height:32px;
+            word-break:break-all;
+            text-overflow:ellipsis;
+            white-space:nowrap;
+            overflow:hidden;
+            word-wrap:normal;
+        }
+
+        .current{
+            /*height: 40px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+        .current_snapshot{
+            /*height: 37px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+    </style>
+    <div class="row  cmd-table">
+        <div class="col-md-12">
+            <table class="table table-striped table-bordered table-hover table-condensed" id="cmdops_table" style="table-layout:fixed;"></table>
+        </div>
+    </div>
+
+
+    <div class="row cmd-page">
+        <div class="col-md-12">
+            <div class="pull-right" id="cmdops_page" style=""></div>
+        </div>
+    </div>
+
+    </div>
+
+        
+
+</div>
+
+        </div>
+        <div class="col-md-6 cmdops_result" style="padding-left: 10px; display: none;">
+            <div class="box row col-md-12 " data-widget="box-widget" style="padding-left: 0px;padding-right: 0px;">
+
+        
+
+        <div class="box-header ">
+        
+        <div class="row">
+        <div class="col-md-8">
+            <button type="button" class="btn btn-default cmdops-result-btn" onclick="m.cmdresultppt.evtSelectAll()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">全选</span>
+
+</button>            <button type="button" class="btn btn-default cmdops-result-btn pl-2" onclick="m.cmdresultppt.evtSelectNone()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">全不选</span>
+
+</button>            <button type="button" class="btn btn-default cmdops-result-btn pl-2" onclick="m.cmdresultppt.evtExportFile()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">导出</span>
+
+</button>            <button type="button" class="btn btn-default cmdops-result-btn" onclick="m.cmdresultppt.evtDeleteFile()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">删除</span>
+
+</button>        </div>
+        <div class=" col-md-4">
+            <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search cmdops_result_search" id="cmdops_result_table_search">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入文件名称" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+        </div>
+    </div>
+
+    </div>
+
+        <div class="box-body ">
+        
+    <style>
+        table  tbody  tr td{
+            /*background-color: #FFFFFF;*/
+            padding-left:4px;
+            padding-right:4px;
+            height:32px;
+            word-break:break-all;
+            text-overflow:ellipsis;
+            white-space:nowrap;
+            overflow:hidden;
+            word-wrap:normal;
+        }
+
+
+        .current{
+            /*height: 40px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+
+        .current_snapshot{
+            /*height: 37px;*/
+            /*background: url(/static/bastion/client/resource_current_bg.jpg) repeat-x;*/
+            background-color: #d6e8ff;
+            width: 100%;
+            position: relative;
+        }
+
+    </style>
+    <div class="row  cmd-result-table">
+        <div class="col-md-12">
+            <table class="table table-striped table-bordered table-hover table-condensed" id="cmdops_result_table" style="table-layout:fixed;"></table>
+        </div>
+    </div>
+
+
+    <div class="row cmd-result-page">
+        <div class="col-md-12">
+            <div class="pull-right" id="cmdops_result_page" style=""></div>
+        </div>
+    </div>
+
+
+
+    </div>
+
+        
+
+</div>
+
+        </div>
+
+    </div>
+
+
+        <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/daterangepicker.css">    <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/bootstrap-timepicker.css">    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/moment.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/daterangepicker.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/bootstrap-timepicker.js.下载"></script>
+
+    <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/pagination.css">    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/pager.js.下载"></script>    <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/table_sort.css">    <link rel="stylesheet" type="text/css" href="./西藏高驰运维安全网关（国密）_files/zTreeStyle.css">
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/table2.js.下载"></script>
+
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery.ztree.all.min.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/md5.js.下载"></script>    
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/List.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/index.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/ppt.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/table.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/table_tool.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/template.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/tree.js.下载"></script>
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/btn.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/template_page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/page_tool.js.下载"></script>
+
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/group_tree.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/trees.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/group.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/services.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/snapshot.js.下载"></script>
+
+    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/batchLoginListTable.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/batchLoginPage.js.下载"></script>
+
+
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cache.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/ops.ppt.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/ops.page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/ops.table.js.下载"></script>
+
+
+
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.main.ppt.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.main.page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.main.table.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.result.ppt.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.result.page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmd.result.table.js.下载"></script>
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmdopslist.ppt.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmdopslist.page.js.下载"></script>    <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/cmdopslist.table.js.下载"></script>
+
+        <form action="https://172.17.15.20/client/index/maintenance" method="post" id="_iframeForm" name="_iframeForm" target="_hiddenIframe">
+</form>
+<iframe class="hide" name="_hiddenIframe" id="_hiddenIframe" scrolling="no" frameborder="0" src="./西藏高驰运维安全网关（国密）_files/saved_resource.html"></iframe>
+
+        <style>
+    .text-muted {
+        color: red;
+    }
+</style>
+
+
+    <div id="addcmdops" style="display: none;font-size: 14px;">
+    <div class="col-md-12">
+        <div class="box">
+            <div class="box-header">
+                <div class="col-md-9">
+                </div>
+                <div class="col-md-3">
+                    <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search " id="cmdopslistSearch">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入设备名称/ip/域" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+                </div>
+            </div>
+            <div class="box-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <table class="table table-striped table-bordered table-hover table-condensed" id="addcmdopslist" style="table-layout: fixed"></table>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="pull-right" id="addcmdopspage" style=""></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+        <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/jquery.Storage.js.下载"></script>     <script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/timeppt.js.下载"></script>    <iframe class="hide" name="_hiddenIframe" id="_hiddenIframe" scrolling="no" frameborder="0" src="./西藏高驰运维安全网关（国密）_files/saved_resource(1).html"></iframe>
+
+
+</section>    
+	
+
+
+
+    
+
+	
+	
+
+
+
+    
+
+
+
+    
+
+
+
+    
+
+
+
+<script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/ppt.js(1).下载"></script><script type="text/javascript" src="./西藏高驰运维安全网关（国密）_files/multi.js.下载"></script>
+
+<a href="https://172.17.15.20/client/index/maintenance#" target="_blank" id="_openpageid"></a>
+
+</div><div class="daterangepicker dropdown-menu ltr single opensright"><div class="calendar left single" style="display: block;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_start" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="calendar right" style="display: none;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_end" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="ranges"><div class="range_inputs"><button class="applyBtn btn btn-sm btn-success" disabled="disabled" type="button">确定</button> <button class="cancelBtn btn btn-sm btn-default" type="button">取消</button></div></div></div><div class="daterangepicker dropdown-menu ltr single opensright"><div class="calendar left single" style="display: block;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_start" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="calendar right" style="display: none;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_end" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="ranges"><div class="range_inputs"><button class="applyBtn btn btn-sm btn-success" disabled="disabled" type="button">确定</button> <button class="cancelBtn btn btn-sm btn-default" type="button">取消</button></div></div></div><div class="daterangepicker dropdown-menu ltr single opensright"><div class="calendar left single" style="display: block;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_start" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="calendar right" style="display: none;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_end" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="ranges"><div class="range_inputs"><button class="applyBtn btn btn-sm btn-success" disabled="disabled" type="button">确定</button> <button class="cancelBtn btn btn-sm btn-default" type="button">取消</button></div></div></div><div class="daterangepicker dropdown-menu ltr single opensright"><div class="calendar left single" style="display: block;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_start" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="calendar right" style="display: none;"><div class="daterangepicker_input"><input class="input-mini form-control" type="text" name="daterangepicker_end" value="" style="display: none;"><i class="fa fa-calendar glyphicon glyphicon-calendar" style="display: none;"></i><div class="calendar-time"><div></div><i class="fa fa-clock-o glyphicon glyphicon-time"></i></div></div><div class="calendar-table"></div></div><div class="ranges"><div class="range_inputs"><button class="applyBtn btn btn-sm btn-success" disabled="disabled" type="button">确定</button> <button class="cancelBtn btn btn-sm btn-default" type="button">取消</button></div></div></div>
+
+        
+        <style>
+    #_infoDialog div {
+        line-height: 25px;
+    }
+
+    ._info_situation{
+        border:1px solid #cccccc;
+        height:100px;
+        width: 297px;
+        overflow:auto;
+        padding:0px 5px;
+    }
+
+    .clear{
+        clear: both;
+    }
+
+    .info{
+        margin-left: 37px;
+    }
+
+</style>
+
+
+
+
+
+<div style="display: none;" id="_loadingDialog">
+    <div class="ui-widget-overlay ui-front" style="z-index:998;"></div>
+    <div class="loadingbox" style="z-index:999">
+        <div class="loadingmsg">
+            <div class="part_1">
+                &nbsp;
+            </div>
+            <div class="part_2">
+                <span id="_loadingMessage">正在加载 ...</span> <span id="_timer"></span>
+            </div>
+            <div class="part_3">
+                <span class="closebutton" onclick="javascript:global.custom.unloading();"><span class="closebutton_in"></span></span>
+            </div>
+            <div style="clear:both;"></div>
+        </div>
+           </div>
+</div>    
+
+<div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable" tabindex="-1" role="dialog" aria-describedby="_alertDialog" aria-labelledby="ui-id-1" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-1" class="ui-dialog-title">提示</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div style="" id="_alertDialog" class="ui-dialog-content ui-widget-content">
+    <div mark="left">&nbsp;</div>
+    <div mark="right" class="_alertConfirm_right"><div mark="message"></div></div>
+    <div class="clear"></div>
+</div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable" tabindex="-1" role="dialog" aria-describedby="_confirmDialog" aria-labelledby="ui-id-2" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-2" class="ui-dialog-title">提示</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div style="" id="_confirmDialog" class="ui-dialog-content ui-widget-content">
+    <div mark="left">&nbsp;</div>
+    <div mark="right" class="_alertConfirm_right"><div mark="message"></div></div>
+    <div class="clear"></div>
+</div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable" tabindex="-1" role="dialog" aria-describedby="_infoDialog" aria-labelledby="ui-id-3" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-3" class="ui-dialog-title">提示</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div style="" id="_infoDialog" class="ui-dialog-content ui-widget-content">
+    <div mark="left">&nbsp;</div>
+    <div mark="right" class="_alertConfirm_right">
+        <div mark="message"></div>
+    </div>
+    <div class="clear"></div>
+    <div class="info" style="clear:both;margin-left: 37px;">
+        <div>描述信息：</div>
+        <div class="_info_situation" style="border:1px solid #cccccc;height:100px;width: 297px;overflow:auto;padding:0px 5px;"></div>
+    </div>
+</div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="snapshot_dialog" aria-labelledby="ui-id-4" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-4" class="ui-dialog-title">添加登录快照</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="snapshot_dialog" class="form-group ui-dialog-content ui-widget-content" style="">
+        <label for="">快照名称</label>
+        <input type="text" class="form-control" name="snapshot">
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">退出</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="login_msg" aria-labelledby="ui-id-5" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-5" class="ui-dialog-title">信息</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="login_msg" style="" class="ui-dialog-content ui-widget-content">
+        <div class="form-group">
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">关闭</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-dialog-buttons ui-draggable no-close" tabindex="-1" role="dialog" aria-describedby="choose_approver" aria-labelledby="ui-id-6" style="height: auto; width: 480px; top: 167.5px; left: 725px; display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-6" class="ui-dialog-title">二次审批</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="choose_approver" style="font-size: 14px; width: auto; min-height: 0px; max-height: none; height: 187px;" class="ui-dialog-content ui-widget-content">
+    <div class="" role="menu">
+        <form role="" method="post">
+            <input style="display: none" type="text" id="operation_guid" name="operation_guid">
+            <div class="row col-md-12 form-group" style="display: none">
+                <label class="control-label" for="approval_type">二次审批方式</label>
+                <input class="form-control" type="text" id="approval_type" name="approval_type">
+            </div>
+            <div class="row col-md-12 form-group">
+                <label class="control-label" for="approver_id"><span id="device_name"></span>&nbsp;当前登录需要二次审批</label>
+                <select class="form-control" id="approver_id" name="approver_id">
+                </select>
+            </div>
+
+        </form>
+    </div>
+</div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">确定</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">取消</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="generate_vcode" aria-labelledby="ui-id-7" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-7" class="ui-dialog-title">校验验证码</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="generate_vcode" style="font-size: 14px;" class="ui-dialog-content ui-widget-content">
+    <div class="" role="menu">
+        <form role="" method="post">
+            <input type="text" id="log_id" name="log_id" style="display: none">
+            <div class="row col-md-12 form-group" style="display: none">
+                <label class="control-label" for="send_param">DATA</label>
+                <input class="form-control" type="text" id="send_param" name="send_param">
+            </div>
+            <div class="row col-md-12 form-group">
+                <div class="time_div">重发倒计时：<span id="time_left"></span></div>
+            </div>
+            <div class="row col-md-12 form-group" style="margin-top: 20px;margin-left: 10px;">
+                <input style="width: 280px;" class="form-control" type="text" id="approver_vcode" name="approver_vcode" placeholder="请输入验证码">
+                <button type="button" class="btn btn-primary" id="send_again" name="send_again">重新发送</button>
+
+            </div>
+
+        </form>
+    </div>
+</div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">确定</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">取消</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">返回</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="information_dialog" aria-labelledby="ui-id-8" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-8" class="ui-dialog-title">角色信息说明</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="information_dialog" class="form-group ui-dialog-content ui-widget-content" style="">
+        <table class="table " style="overflow: auto">
+            <thead>
+            <tr>
+                <th style="width: 25%">角色名称</th>
+                <th style="width: 15%">登录审批</th>
+                <th style="width: 30%">命令控制</th>
+                <th style="width: 30%">时间限制</th>
+            </tr>
+
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">退出</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="batch-login" aria-labelledby="ui-id-9" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-9" class="ui-dialog-title">批量登录</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="batch-login" style="font-size: 14px;" class="ui-dialog-content ui-widget-content">
+
+    <div class="row col-md-12">
+        <div class="box">
+            <div class="box-header">
+                <div class="col-md-9">
+                    <button type="button" class="btn btn-default " onclick="m.ppt.evtCacheListRemove()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">移除</span>
+
+</button>                </div>
+                <div class="col-md-3">
+                    <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search batchLoginSearch" id="batchLoginSearch">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入备名称/ip/域/工具/服务/帐号" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+                </div>
+            </div>
+            <div class="box-body">
+                <div class="row">
+                    <div class="col-md-12">
+                        <table class="table table-striped table-bordered table-hover table-condensed" id="batch_login_list" style="table-layout: fixed"></table>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="pull-right" id="batch-login-list-pagination" style=""></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">登录</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="approver-Dialog-dom887" aria-labelledby="ui-id-10" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-10" class="ui-dialog-title">二次审批 - 站内消息审批</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="approver-Dialog-dom887" style="" class="ui-dialog-content ui-widget-content"><form enctype="application/x-www-form-urlencoded" onsubmit="return false;" action="https://172.17.15.20/client/index/maintenance#"><input type="hidden" name="operation_guid" value=""><input type="hidden" name="approval_type" value=""><input type="hidden" name="log_id" value=""><input type="hidden" name="send_param" value=""><div class="approver-Dialog-pjax-dom"></div></form></div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">取消</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="cmd_ops" aria-labelledby="ui-id-11" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-11" class="ui-dialog-title">命令自动执行</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="cmd_ops" style="font-size: 14px;" class="ui-dialog-content ui-widget-content">
+    <form role="" href="#" onsubmit="return false;" method="post">
+        <input type="hidden" name="id">
+        <div class="col-md-4" id="resourceBase_ppt1" style="border-right: 1px solid #ddd;">
+            <input type="hidden" name="id" value="">
+                        <div class="row" style="margin: 0 0 10px 0; padding: 0;">
+                <label for="contain"><span class="text-muted" aria-hidden="true">*</span>分组名称</label>
+                <div class="form-group" mark="group_name">
+                    <div class="col-md-10" style="margin-left:0;margin-right:0; padding-left:0; padding-right:0;">
+                        <input class="form-control" type="text" placeholder="请输入分组名称" name="group_name">
+                    </div>
+                </div>
+            </div>
+                        <div class="form-group">
+                <label for="contain"><span class="text-muted" aria-hidden="true">*</span>执行频率：&nbsp;&nbsp;
+                </label>
+                <div>
+                    <div class="col-md-4 form-inline radio"><label><input type="radio" name="cycle" value="1" checked="">立即</label></div>
+                    <div class="col-md-4 form-inline radio" style="margin-top: 10px;"><label><input type="radio" name="cycle" value="2">周期</label></div>
+                    <div class="col-md-4 form-inline radio" style="margin-top: 10px;"><label><input type="radio" name="cycle" value="3">定时</label></div>
+                </div>
+            </div>
+                        <div class="form-group cycletime cycle2 hidden">
+                <label><span class="text-red" aria-hidden="true">*</span>首次任务执行时间</label>
+                <div class="col-md-12" style="padding: 0; margin-bottom: 12px;">
+                    <div class="col-md-7" style="padding: 0px;">
+                        <input type="text" class="form-control pull-left" id="js_first_runtime" name="first_runtime" autocomplete="off">
+
+                                            </div>
+                    <div class="col-md-5" style="padding:0px;">
+                        每&nbsp;<input class="form-control" name="select_time_ord" id="js_select_time_ord" type="text" style="width: 48px;" size="3" maxlength="3">&nbsp;天
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group cycletime cycle3 hidden">
+                <label><span class="text-red" aria-hidden="true">*</span>定时执行时间</label>
+                <div>
+                    <input type="text" class="form-control pull-left" id="js_runtime" name="runtime" style="margin-bottom: 12px;" autocomplete="off">
+                                    </div>
+            </div>
+
+                        <div class="form-group">
+                <label for="thread_number"><span class="text-muted" aria-hidden="true">*</span>线程数
+                    <i tabindex="0" class="fa fa-question-circle" data-html="true" id="1778134748" data-toggle="popover" data-placement="right" data-trigger="focus" data-content="线程数只能是1-10的正整数" data-original-title="" title=""></i>
+
+<script type="application/javascript">
+    $(function(){
+        $('[data-toggle="popover"]').popover({container: 'body'});
+        // 鼠标放上去时聚焦，移出去时失焦
+        var id = ("1778134748" == "" ? "help" : "1778134748");
+        $("#"+id).hover(function(){
+            $("#"+id).trigger('focus');
+        }, function() {
+            $("#"+id).trigger('blur');
+        });
+    });
+</script>                </label>
+                <input class="form-control" type="text" placeholder="线程数只能是1-10的正整数" name="thread_number" value="3">
+            </div>
+
+                        <div class="form-group">
+                <label for="device_group_id"><span class="text-red" aria-hidden="true">*</span>命令
+                    <i tabindex="0" class="fa fa-question-circle" data-html="true" id="cmd_help" data-toggle="popover" data-placement="right" data-trigger="focus" data-content="不支持交互命令及长耗时命令" data-original-title="" title=""></i>
+
+<script type="application/javascript">
+    $(function(){
+        $('[data-toggle="popover"]').popover({container: 'body'});
+        // 鼠标放上去时聚焦，移出去时失焦
+        var id = ("cmd_help" == "" ? "help" : "cmd_help");
+        $("#"+id).hover(function(){
+            $("#"+id).trigger('focus');
+        }, function() {
+            $("#"+id).trigger('blur');
+        });
+    });
+</script>                </label>
+                <textarea class="form-control" name="remark" rows="10"></textarea>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <!-- Nav tabs -->
+            <div class="box">
+                <div class="box-header">
+                    <div class="col-md-8">
+                        <button type="button" class="btn btn-default" onclick="m.cmdopsppt.evtAddCmdOpsDevice()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">添加</span>
+
+</button>                        <button type="button" class="btn btn-default" onclick="m.cmdopsppt.evtCacheListRemove()">
+    
+<span class="glyphicon glyphicon-" aria-hidden="true" style="color:green"></span><span style="color: #0072b4;">删除</span>
+
+</button>                    </div>
+                    <div class="col-md-4">
+                        <style>
+.bh-search {
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+.bh-search input[type="text"],
+.bh-search .btn {
+    box-shadow: none;
+    background-color: #fff;
+    border: 1px solid transparent;
+    height: 32px;
+}
+.bh-search input[type="text"] {
+    color: #000;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 2px;
+    padding: 0 5px;
+}
+.bh-search .btn {
+    border-top-left-radius: 0;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    border-bottom-left-radius: 0;
+}
+.bh-search .input-group-btn{
+    font-size:initial;
+}
+</style>
+
+
+
+<div class="bh-search cmdopsSearch" id="cmdopsSearch">
+    <div class="input-group">
+        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入设备名称/ip/域/服务/角色" data-original-title="" title="">
+        <span class="input-group-btn" id="search_span">
+            <button class="btn btn-flat" type="button">
+                <i class="fa fa-search"></i>
+            </button>
+        </span>
+    </div>
+</div>
+
+<script type="application/javascript">
+    $('.bh-search-input').focus(function () {
+        $(".bh-search-input:focus").popover({'html': true, container: 'body'});
+        $(".bh-search-input:focus").popover('show');
+    });
+    $('.bh-search-input').focusout(function () {
+        $(".bh-search-input:focus").popover('hide');
+    });
+</script>
+                    </div>
+                </div>
+                <div class="box-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <table class="table table-striped table-bordered table-hover table-condensed" id="cmd_ops_list" style="table-layout: fixed"><thead><tr><th class="text-center" style="width:20px;"><input type="checkbox" data-selector-val="#cmd_ops_list"></th><th style="">设备名称</th><th style="width: 15%;">设备ip</th><th style="width: 15%;">服务名称</th><th style="width: 15%;">角色</th><th style="width: 15%;">登录帐号</th><th style="width: 15%;">切换用户</th></tr></thead><tbody><tr><td class="text-center text-green" colspan="7">暂无数据</td></tr></tbody></table>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+            <!-- Tab panes -->
+        </div>
+    </form>
+    <div class="">
+        <div class="col-md-12">
+            <div class="pull-right" id="cmd-ops-list-pagination" style=""><div class="whj_jqueryPaginationCss-1"><div class="whj_padding whj_color">默认显示</div><select class="whj_border whj_bgc whj_hover" name="whj_pageSize"><option value="5">5</option><option value="10" selected="">10</option><option value="15">15</option><option value="20">20</option></select><div class="whj_padding whj_color">行</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_firstPage">首页</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_previousPage">&lt;&lt;</div><div class="whj_border whj_padding whj_bgc whj_checked" name="whj_page" data-page="1">1</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_nextPage">&gt;&gt;</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_lastPage">尾页</div><div class="whj_padding whj_color">跳至</div><input type="text" style="width: 35px;" class="whj_border whj_color" name="whj_toPage"><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_confirm">确定</div><div class="whj_padding whj_color">共1页</div></div></div>
+        </div>
+    </div>
+</div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">退出</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="batch_login" aria-labelledby="ui-id-12" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-12" class="ui-dialog-title">添加批量登录组</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="batch_login" style="" class="ui-dialog-content ui-widget-content">
+        <div class="checkbox">
+            <label>
+                <input type="checkbox" id="flag"> 使用已有批量登录组名
+            </label>
+        </div>
+
+        <div mark="batch_login">
+
+        </div>
+
+        <div class="form-group">
+            <label for="group_name">批量登录组名称</label>
+            <input type="text" class="form-control" id="batch_login_name">
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">关闭</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="custom_group" aria-labelledby="ui-id-13" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-13" class="ui-dialog-title">选择收藏夹</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="custom_group" style="" class="ui-dialog-content ui-widget-content">
+
+
+        <div class="checkbox">
+            <label>
+                <input type="checkbox" id="flag"> 选择现有收藏夹
+            </label>
+        </div>
+
+
+        <div mark="custom_group">
+        </div>
+
+        <div class="form-group">
+            <label for="group_name">新建收藏夹</label>
+            <input type="text" class="form-control" id="custom_group_name">
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">确定</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">关闭</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="edit_tool" aria-labelledby="ui-id-14" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-14" class="ui-dialog-title">编辑工具</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="edit_tool" style="" class="ui-dialog-content ui-widget-content">
+        <div mark="edit_tool">
+            <style>
+                #a table  tbody  tr td{
+                    background-color: #FFFFFF;
+                    padding-left:4px;
+                    padding-right:4px;
+                    height:32px;
+                    word-break:break-all;
+                    text-overflow:ellipsis;
+                    white-space:nowrap;
+                    overflow:hidden;
+                    word-wrap:normal;
+                }
+
+
+            </style>
+            <div class="row">
+                <div class="col-md-12">
+                    <table class="table table-striped table-bordered table-hover table-condensed" id="b" style="table-layout:fixed;"><thead><tr><th class="text-center" style="width:20px;"><input type="checkbox" data-selector-val="#b"></th><th style="width: 25%;">应用发布服务器名称</th><th style="width: 25%;">ip</th><th style="width: 25%;">状态</th><th style="width: 25%;">编辑工具名称</th></tr></thead><tbody><tr><td class="text-center text-green" colspan="5">暂无数据</td></tr></tbody></table>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="pull-right" id="pagination_2" style=""><div class="whj_jqueryPaginationCss-1"><div class="whj_padding whj_color">默认显示</div><select class="whj_border whj_bgc whj_hover" name="whj_pageSize"><option value="10">10</option><option value="20" selected="">20</option><option value="50">50</option><option value="100">100</option></select><div class="whj_padding whj_color">行</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_firstPage">首页</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_previousPage">上一页</div><div class="whj_border whj_padding whj_bgc whj_checked" name="whj_page" data-page="1">1</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_nextPage">下一页</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_lastPage">尾页</div><div class="whj_padding whj_color">跳至</div><input type="text" style="width: 35px;" class="whj_border whj_color" name="whj_toPage"><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_confirm">确定</div><div class="whj_padding whj_color">共1页</div></div></div>
+                </div>
+            </div>
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">退出</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="batch-approve611" aria-labelledby="ui-id-15" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-15" class="ui-dialog-title">批量登录二次审批</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="batch-approve611" style="" class="ui-dialog-content ui-widget-content"><form enctype="application/x-www-form-urlencoded" onsubmit="return false;" action="https://172.17.15.20/client/index/maintenance#" class="form-horizontal"><div class="col-md-8"></div><div class="col-md-4" style="margin-bottom: 6px;"><div class="bh-search">    <div class="input-group">        <input type="text" class="form-control bh-search-input" data-toggle="popover" data-placement="top" data-trigger="focus" data-content="请输入设备/ip/服务/角色/帐号/工具" data-original-title="" title="">        <span class="input-group-btn" id="search_span">            <button class="btn btn-flat" type="button">                <i class="fa fa-search"></i>            </button>        </span>    </div></div></div><div class="col-md-12"><table class="table table-striped table-bordered table-hover table-condensed batch-approve-list"><thead><tr><th>设备名称</th><th style="width: 10%;">ip/域</th><th style="width: 10%;">服务</th><th style="width: 10%;">角色</th><th style="width: 10%;">帐号</th><th style="width: 10%;">工具</th><th style="width: 10%;">申请授权</th></tr></thead><tbody><tr><td class="text-center text-green" colspan="7">暂无数据</td></tr></tbody></table></div><div class="col-md-12"><div class="pull-right batch-approve-page"><div class="whj_jqueryPaginationCss-1"><div class="whj_padding whj_color">默认显示</div><select class="whj_border whj_bgc whj_hover" name="whj_pageSize"><option value="10" selected="">10</option><option value="20">20</option><option value="50">50</option><option value="100">100</option></select><div class="whj_padding whj_color">行</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_firstPage">&lt;&lt;</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_previousPage">&lt;</div><div class="whj_border whj_padding whj_bgc whj_checked" name="whj_page" data-page="1">1</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_nextPage">&gt;</div><div class="whj_border whj_padding whj_bgc whj_hoverDisable" name="whj_lastPage">&gt;&gt;</div><div class="whj_padding whj_color">跳至</div><input type="text" style="width: 35px;" class="whj_border whj_color" name="whj_toPage"><div class="whj_border whj_padding whj_bgc whj_hover" name="whj_confirm">确定</div><div class="whj_padding whj_color">共1页</div></div></div></div></form></div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">确定</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">取消</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="batch_login_group" aria-labelledby="ui-id-16" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-16" class="ui-dialog-title">添加批量登录组</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="batch_login_group" style="" class="ui-dialog-content ui-widget-content">
+        <div class="form-group">
+            <label class="control-label" for="bh-org-property-name-batch">名称</label>
+            <input class="form-control" id="bh-org-property-name-batch" name="name" type="text">
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">关闭</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front no-close ui-dialog-buttons ui-draggable" tabindex="-1" role="dialog" aria-describedby="custom_group_group" aria-labelledby="ui-id-17" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-17" class="ui-dialog-title">选择收藏夹</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="custom_group_group" style="" class="ui-dialog-content ui-widget-content">
+        <div class="form-group">
+            <label class="control-label" for="bh-org-property-name-custom">名称</label>
+            <input class="form-control" id="bh-org-property-name-custom" name="name" type="text">
+        </div>
+    </div><div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">保存</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">关闭</span></button></div></div></div><div class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-front ui-draggable" tabindex="-1" role="dialog" aria-describedby="export-file-select-time" aria-labelledby="ui-id-18" style="display: none;"><div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span id="ui-id-18" class="ui-dialog-title">导出</span><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only ui-dialog-titlebar-close" role="button" aria-disabled="false" title="close"><span class="ui-button-icon-primary ui-icon ui-icon-closethick"></span><span class="ui-button-text">close</span></button></div><div id="export-file-select-time" style="" class="ui-dialog-content ui-widget-content">
+    <form onsubmit="return false;" enctype="application/x-www-form-urlencoded" href="#" method="post" role="form">
+        <div class="form-group col-md-12 radio">
+            <label><input type="radio" name="export-file-mode" value="1" checked="checked">最近一次结果</label>
+        </div>
+        <div class="form-group col-md-12 radio" style="padding-top: 6px;">
+            <label><input type="radio" name="export-file-mode" value="2">全部结果</label>
+        </div>
+        <div class="form-group col-md-12 radio">
+            <div style="margin-right: 0; padding-left: 0; padding-right: 0; padding-top: 6px;">
+                <label class="radio-inline"><input type="radio" name="export-file-mode" value="3">选择时间</label></div>
+        </div>
+        <div class="form-group col-md-12">
+            <div class="col-md-6" style="margin-right: 0; padding-right: 0;"><input type="text" class="form-control disabled" id="export-file-select-time-input-begin" disabled="disabled">
+
+<script type="application/javascript">
+    //判断是否带时间
+    if (true == true) {
+        timePicker = true;
+        format = 'YYYY-MM-DD HH:mm:ss';
+        if ("1" == '') {
+            timePickerIncrement = 1;
+        } else {
+            timePickerIncrement = parseInt("1");
+        }
+    } else {
+        timePicker = false;
+        format = 'YYYY-MM-DD';
+    }
+
+    //判断是否是单日历
+    if (true == true ) {
+        singleDatePicker = true;
+    } else {
+        singleDatePicker = false;
+    }
+
+    //判断是否设置初始开始日期时间
+    if ("" == '') {
+        //startDate = moment().format('YYYY-MM-DD') + ' 00:00:00';
+        startDate = moment().format('YYYY-MM-DD H:m:s');
+    } else {
+        startDate = "";
+    }
+
+    //判断是否设置初始结束日期时间
+    if ("" == '') {
+        endDate = moment().format('YYYY-MM-DD') + ' 23:59:59';
+    } else {
+        endDate = "";
+    }
+
+    //判断是否设置最小开始日期时间
+    if ("" == '') {
+        minDate = '1970-01-01 00:00:00';
+    } else {
+        minDate = ""
+    }
+
+    //判断是否设置最大结束日期时间
+    if ("" == '') {
+        maxDate = '2037-12-31 23:59:59';
+    } else {
+        maxDate = "";
+    }
+
+    $("#export-file-select-time-input-begin").daterangepicker(
+            {
+                showDropdowns: true,  //年月份下拉框
+                singleDatePicker: singleDatePicker,  //单个日期
+                timePicker: timePicker,
+                timePickerIncrement: timePickerIncrement, //时间增量，单位为分钟
+                timePicker24Hour: true,
+                timePickerSeconds: true,  //时间，带秒
+                startDate: startDate,  // 开始日期时间
+                endDate: endDate, // 结束日期时间
+                minDate: minDate, // 最小开始日期时间
+                maxDate: maxDate, // 最大结束日期时间
+//                    autoUpdateInput: true, //设置初始值，将DOM内的值赋到Input中
+                locale: {
+                    format: format,
+                    applyLabel: "确定",
+                    cancelLabel: "取消",
+                    daysOfWeek: ["日", "一", "二", "三", "四", "五", "六"],
+                    monthNames: ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"]
+                },
+                format: format
+            }, function (start, end, label) {
+                $("#export-file-select-time-input-begin").html(start.format(format) + ' - ' + end.format(format));
+            }
+    );
+
+    $("#export-file-select-time-input-begin").on('cancel.daterangepicker', function(ev, picker) {
+        //do something, like clearing an input
+        $("#export-file-select-time-input-begin").val('');
+    });
+</script></div>
+            <div class="col-md-6" style="margin-right: 0; padding-right: 0;"><input type="text" class="form-control disabled" id="export-file-select-time-input-end" disabled="disabled">
+
+<script type="application/javascript">
+    //判断是否带时间
+    if (true == true) {
+        timePicker = true;
+        format = 'YYYY-MM-DD HH:mm:ss';
+        if ("1" == '') {
+            timePickerIncrement = 1;
+        } else {
+            timePickerIncrement = parseInt("1");
+        }
+    } else {
+        timePicker = false;
+        format = 'YYYY-MM-DD';
+    }
+
+    //判断是否是单日历
+    if (true == true ) {
+        singleDatePicker = true;
+    } else {
+        singleDatePicker = false;
+    }
+
+    //判断是否设置初始开始日期时间
+    if ("" == '') {
+        //startDate = moment().format('YYYY-MM-DD') + ' 00:00:00';
+        startDate = moment().format('YYYY-MM-DD H:m:s');
+    } else {
+        startDate = "";
+    }
+
+    //判断是否设置初始结束日期时间
+    if ("" == '') {
+        endDate = moment().format('YYYY-MM-DD') + ' 23:59:59';
+    } else {
+        endDate = "";
+    }
+
+    //判断是否设置最小开始日期时间
+    if ("" == '') {
+        minDate = '1970-01-01 00:00:00';
+    } else {
+        minDate = ""
+    }
+
+    //判断是否设置最大结束日期时间
+    if ("" == '') {
+        maxDate = '2037-12-31 23:59:59';
+    } else {
+        maxDate = "";
+    }
+
+    $("#export-file-select-time-input-end").daterangepicker(
+            {
+                showDropdowns: true,  //年月份下拉框
+                singleDatePicker: singleDatePicker,  //单个日期
+                timePicker: timePicker,
+                timePickerIncrement: timePickerIncrement, //时间增量，单位为分钟
+                timePicker24Hour: true,
+                timePickerSeconds: true,  //时间，带秒
+                startDate: startDate,  // 开始日期时间
+                endDate: endDate, // 结束日期时间
+                minDate: minDate, // 最小开始日期时间
+                maxDate: maxDate, // 最大结束日期时间
+//                    autoUpdateInput: true, //设置初始值，将DOM内的值赋到Input中
+                locale: {
+                    format: format,
+                    applyLabel: "确定",
+                    cancelLabel: "取消",
+                    daysOfWeek: ["日", "一", "二", "三", "四", "五", "六"],
+                    monthNames: ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"]
+                },
+                format: format
+            }, function (start, end, label) {
+                $("#export-file-select-time-input-end").html(start.format(format) + ' - ' + end.format(format));
+            }
+    );
+
+    $("#export-file-select-time-input-end").on('cancel.daterangepicker', function(ev, picker) {
+        //do something, like clearing an input
+        $("#export-file-select-time-input-end").val('');
+    });
+</script></div>
+        </div>
+    </form>
+</div></div></body></html>
