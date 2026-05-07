@@ -1,6 +1,6 @@
 # Bastion Auto Fill
 
-一个 Chrome Manifest V3 插件，用于简化堡垒机运维登录流程：
+一个 Chrome Manifest V2 插件，用于简化堡垒机运维登录流程：
 
 1. 打开堡垒机 URL 后，插件先按 URL 规则匹配堡垒机配置。
    - 只有一个堡垒机用户：自动填入账号和密码。
@@ -15,6 +15,8 @@
 2. 开启右上角“开发者模式”
 3. 点击“加载已解压的扩展程序”
 4. 选择本项目目录
+
+> 说明：当前分支面向 Manifest V2。新版 Chrome 已逐步限制 Manifest V2 扩展加载，如无法安装，请使用仍支持 Manifest V2 的 Chromium/Chrome 环境或企业策略。
 
 ## 配置说明
 

@@ -4,17 +4,48 @@ const DEFAULT_SETTINGS = {
   bastions: []
 };
 
-let state = structuredClone(DEFAULT_SETTINGS);
+let state = cloneSettings(DEFAULT_SETTINGS);
 
 const $ = (selector) => document.querySelector(selector);
 const bastionsEl = $('#bastions');
 
+function storageGet(keys) {
+  return new Promise((resolve, reject) => {
+    chrome.storage.local.get(keys, (items) => {
+      const error = chrome.runtime.lastError;
+      error ? reject(new Error(error.message)) : resolve(items);
+    });
+  });
+}
+
+function storageSet(items) {
+  return new Promise((resolve, reject) => {
+    chrome.storage.local.set(items, () => {
+      const error = chrome.runtime.lastError;
+      error ? reject(new Error(error.message)) : resolve();
+    });
+  });
+}
+
+function storageRemove(keys) {
+  return new Promise((resolve, reject) => {
+    chrome.storage.local.remove(keys, () => {
+      const error = chrome.runtime.lastError;
+      error ? reject(new Error(error.message)) : resolve();
+    });
+  });
+}
+
 function uid() {
-  return crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random());
+  return window.crypto && crypto.randomUUID ? crypto.randomUUID() : String(Date.now() + Math.random());
+}
+
+function cloneSettings(settings) {
+  return JSON.parse(JSON.stringify(settings));
 }
 
 async function load() {
-  const saved = await chrome.storage.local.get({ ...DEFAULT_SETTINGS, servers: [] });
+  const saved = await storageGet(Object.assign({}, DEFAULT_SETTINGS, { servers: [] }));
   state = migrateSettings(saved);
   render();
 }
@@ -33,10 +64,9 @@ function migrateSettings(settings) {
   }
 
   return {
-    enabled: settings.enabled ?? DEFAULT_SETTINGS.enabled,
-    autoSubmit: settings.autoSubmit ?? DEFAULT_SETTINGS.autoSubmit,
-    bastions: bastions.map((bastion) => ({
-      ...bastion,
+    enabled: settings.enabled == null ? DEFAULT_SETTINGS.enabled : settings.enabled,
+    autoSubmit: settings.autoSubmit == null ? DEFAULT_SETTINGS.autoSubmit : settings.autoSubmit,
+    bastions: bastions.map((bastion) => Object.assign({}, bastion, {
       id: bastion.id || uid(),
       users: Array.isArray(bastion.users) ? bastion.users : [],
       servers: Array.isArray(bastion.servers) ? bastion.servers : []
@@ -46,8 +76,8 @@ function migrateSettings(settings) {
 
 async function save() {
   readForm();
-  await chrome.storage.local.set(state);
-  await chrome.storage.local.remove('servers');
+  await storageSet(state);
+  await storageRemove('servers');
   const btn = $('#save');
   const old = btn.textContent;
   btn.textContent = '已保存';
@@ -195,7 +225,7 @@ async function importConfig(file) {
 }
 
 document.addEventListener('click', (event) => {
-  const action = event.target?.dataset?.action;
+  const action = event.target && event.target.dataset && event.target.dataset.action;
   if (!action) return;
   if (action === 'remove-bastion') {
     event.target.closest('.bastion-card').remove();
@@ -215,4 +245,7 @@ $('#save').addEventListener('click', save);
 $('#exportConfig').addEventListener('click', exportConfig);
 $('#importConfig').addEventListener('change', (event) => importConfig(event.target.files[0]).catch((err) => alert(`导入失败：${err.message}`)));
 
-load();
+load().catch((err) => {
+  console.error('[Bastion Auto Fill] load options failed:', err);
+  alert(`加载配置失败：${err.message}`);
+});

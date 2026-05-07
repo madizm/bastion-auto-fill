@@ -19,6 +19,15 @@
 
   const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+  function storageGet(keys) {
+    return new Promise((resolve, reject) => {
+      chrome.storage.local.get(keys, (items) => {
+        const error = chrome.runtime.lastError;
+        error ? reject(new Error(error.message)) : resolve(items);
+      });
+    });
+  }
+
   function toRegex(pattern) {
     if (!pattern) return null;
     try {
@@ -91,7 +100,7 @@
       .filter((el) => el.tagName === 'INPUT')
       .map((el) => ({ el, score: scoreByHints(el, PASS_FIELD_HINTS) }))
       .sort((a, b) => b.score - a.score)[0];
-    return hinted?.score > 0 ? hinted.el : null;
+    return hinted && hinted.score > 0 ? hinted.el : null;
   }
 
   function findUsernameInput(inputs, passwordInput) {
@@ -104,7 +113,8 @@
   function setValue(el, value) {
     if (!el || value == null) return;
     const proto = el instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-    const setter = Object.getOwnPropertyDescriptor(proto, 'value')?.set;
+    const descriptor = Object.getOwnPropertyDescriptor(proto, 'value');
+    const setter = descriptor && descriptor.set;
     setter ? setter.call(el, value) : (el.value = value);
     el.dispatchEvent(new Event('input', { bubbles: true }));
     el.dispatchEvent(new Event('change', { bubbles: true }));
@@ -139,8 +149,8 @@
     });
 
     if (options.autoSubmit) {
-      const form = passwordInput?.form || usernameInput?.form;
-      const button = form?.querySelector('button[type="submit"],input[type="submit"]')
+      const form = (passwordInput && passwordInput.form) || (usernameInput && usernameInput.form);
+      const button = (form && form.querySelector('button[type="submit"],input[type="submit"]'))
         || [...document.querySelectorAll('button,input[type="button"],input[type="submit"]')].find((btn) => /登录|登陆|login|sign in|connect|连接/i.test(btn.innerText || btn.value || ''));
       if (button) setTimeout(() => button.click(), 200);
     }
@@ -152,7 +162,8 @@
     if (lastNotice.key === key && Date.now() - lastNotice.at < 3000) return;
     lastNotice = { key, at: Date.now() };
 
-    document.getElementById('baf-fill-notice')?.remove();
+    const oldNotice = document.getElementById('baf-fill-notice');
+    if (oldNotice) oldNotice.remove();
     const notice = document.createElement('div');
     notice.id = 'baf-fill-notice';
     notice.innerHTML = `
@@ -178,7 +189,8 @@
   }
 
   function removeChooser() {
-    document.getElementById('baf-chooser')?.remove();
+    const oldChooser = document.getElementById('baf-chooser');
+    if (oldChooser) oldChooser.remove();
   }
 
   function chooserKey(bastion) {
@@ -239,11 +251,12 @@
   }
 
   function escapeHtml(value) {
-    return String(value ?? '').replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+    return String(value == null ? '' : value).replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
   }
 
   function pageHaystack() {
-    return `${location.href}\n${document.title}\n${document.body?.innerText?.slice(0, 5000) || ''}`;
+    const bodyText = document.body && document.body.innerText ? document.body.innerText.slice(0, 5000) : '';
+    return `${location.href}\n${document.title}\n${bodyText}`;
   }
 
   function serverKey(server) {
@@ -254,8 +267,49 @@
     return (servers || []).filter((server) => matchesPattern(server.hostPattern, text));
   }
 
+  function elementContextText(el) {
+    if (!el) return '';
+    const values = [...el.querySelectorAll('input,select,textarea')]
+      .map((field) => {
+        if (field.tagName === 'SELECT') {
+          const selected = field.options[field.selectedIndex];
+          return [field.name, field.id, field.value, selected && selected.text].filter(Boolean).join(' ');
+        }
+        return [field.name, field.id, field.value, field.placeholder].filter(Boolean).join(' ');
+      })
+      .filter(Boolean)
+      .join('\n');
+    return [el.innerText, values].filter(Boolean).join('\n');
+  }
+
+  function getActiveServerContext() {
+    const activeEl = document.querySelector([
+      'tr .current[mark="device_name"]',
+      'tr .current[mark="device_ip"]',
+      'tr .current[mark="device_service"]',
+      'tr button.btn-primary[device_id]',
+      'tr button.btn-success[device_id]',
+      'tr [aria-selected="true"]',
+      'tr.selected',
+      'tr.active'
+    ].join(','));
+    const row = activeEl && activeEl.closest('tr');
+    return row ? elementContextText(row) : '';
+  }
+
+  function hasServerLoginForm() {
+    return Boolean(document.querySelector([
+      '#login input[name="custom_account"]',
+      '#login input[name="custom_password"]',
+      '#login select[name="device_account"]',
+      '#login button[mark="login"]',
+      'input[name="custom_account"]',
+      'input[name="custom_password"]'
+    ].join(',')));
+  }
+
   function getClickContext(target) {
-    const el = target instanceof Element ? target : target?.parentElement;
+    const el = target instanceof Element ? target : target && target.parentElement;
     if (!el) return '';
 
     const row = el.closest([
@@ -263,15 +317,15 @@
       '.ant-table-row', '.el-table__row', '.vxe-body--row', '.ivu-table-row',
       '.server-row', '.asset-row', '.host-row', '.machine-row'
     ].join(','));
-    if (row?.innerText) return row.innerText;
+    if (row && row.innerText) return elementContextText(row);
 
     const action = el.closest('a,button,[role="button"]');
-    const container = action?.parentElement || el.parentElement;
-    return container?.innerText || el.innerText || '';
+    const container = (action && action.parentElement) || el.parentElement;
+    return (container && elementContextText(container)) || elementContextText(el) || '';
   }
 
   async function rememberClickedServer(event) {
-    const settings = await chrome.storage.local.get(DEFAULT_SETTINGS);
+    const settings = await storageGet(DEFAULT_SETTINGS);
     if (!settings.enabled) return;
 
     const bastion = (settings.bastions || []).find((item) => matchesPattern(item.urlPattern, location.href));
@@ -298,7 +352,7 @@
   }
 
   async function run() {
-    const settings = await chrome.storage.local.get(DEFAULT_SETTINGS);
+    const settings = await storageGet(DEFAULT_SETTINGS);
     if (!settings.enabled) return;
 
     const url = location.href;
@@ -315,12 +369,21 @@
       assetName: selected.name || selected.hostPattern
     })) return;
 
+    const activeMatches = findMatchingServers(bastion.servers, getActiveServerContext());
+    if (activeMatches.length === 1 && fillCredential(activeMatches[0], {
+      autoSubmit: settings.autoSubmit,
+      assetType: '服务器资产',
+      assetName: activeMatches[0].name || activeMatches[0].hostPattern
+    })) return;
+
     const pageMatches = findMatchingServers(bastion.servers, pageHaystack());
     if (pageMatches.length === 1 && fillCredential(pageMatches[0], {
       autoSubmit: settings.autoSubmit,
       assetType: '服务器资产',
       assetName: pageMatches[0].name || pageMatches[0].hostPattern
     })) return;
+
+    if (hasServerLoginForm()) return;
 
     const users = (bastion.users || []).filter((user) => user.username || user.password);
     if (users.length === 1) fillCredential(users[0], {
